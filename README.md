@@ -1,4 +1,4 @@
-### React.js User Directory Assignment
+# React.js User Directory Assignment
 
 ## Setup
 
@@ -21,21 +21,22 @@
 
  Also used useMap Hook to get the map instance and flyTo method to animate the map to the selected user's location.
 
-# Assumptions 
+### Assumptions 
 1. Assumed that api always returned valid geo cordinated, but later found out it didnt.
 2. Never thought of implementing a card to show user details when hovered on the pin, but got some extra time to polish so implemented it.
 3. As i have never implemented OpenStreet map nor react leaftlet, my first impression where to get api from openstreetmap website and show it inside an iframe, later with the help of ai and leaflet docs found out it provided a map by default.
 4. At first thought of implementing this with js.but as most of the functionalities depend on external api implemnted this project in typescript.
 
-# Limitations
+### Limitations
 1. No pagenation implemented as the data is small.
 2. If two users have same location markers may overlap.
 3. Map performance will drastically decreased if more users are added.Due to the way the markers are implemented.
 4. As search logic is implemented in clientside perfomance can decrease, also instaed of a single filtering logic its repeated in userList and MapView Components.
-# Improvements
+### Improvements
 1. As the data is static we could have cached it to improve perfomance.
 2. Write test cases and test the website extensively.
 3. If i get extra time i will think of a better way to fix marker clustering, so ui becomes clean
 4. Add a toast to notify if user is offilne.
 5. Implement dark mode.
-P.S-  Most of the CSS have been implemented with help of AI
+
+*P.S-  Most of the CSS have been implemented with help of AI*
